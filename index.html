@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tempo geológico x Tempo humano | Infográfico Interativo</title>
+    <meta
+      name="description"
+      content="Infográfico digital interativo sobre Tempo geológico x Tempo humano, com timeline anual da Terra e seção sobre Antropoceno."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <header class="hero reveal" id="topo">
+      <div class="hero__content wrapper">
+        <p class="eyebrow">Infográfico Digital Interativo</p>
+        <h1>Tempo geológico x Tempo humano</h1>
+        <p class="hero__subtitle">
+          A história da Terra cabe em bilhões de anos. A história humana,
+          comparada a essa escala, cabe nos últimos instantes.
+        </p>
+        <div class="hero__chips" role="list" aria-label="Destaques do tema">
+          <span role="listitem"><i class="bi bi-globe-americas"></i> 4,54 bilhões de anos</span>
+          <span role="listitem"><i class="bi bi-layers"></i> Éons, Eras, Períodos, Épocas</span>
+          <span role="listitem"><i class="bi bi-hourglass-split"></i> Humanos nos últimos segundos</span>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="planet"></div>
+        <div class="orbit orbit--1"></div>
+        <div class="orbit orbit--2"></div>
+        <div class="strata"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="numbers wrapper reveal" aria-labelledby="terra-numeros">
+        <h2 id="terra-numeros">A Terra em números</h2>
+        <div class="numbers__grid">
+          <article class="number-card number-card--main">
+            <p class="number-card__label">Idade aproximada da Terra</p>
+            <p class="number-card__value">4,54</p>
+            <p class="number-card__unit">bilhões de anos</p>
+          </article>
+
+          <article class="number-card">
+            <i class="bi bi-search-heart"></i>
+            <h3>Registro geológico</h3>
+            <p>
+              Rochas, fósseis e camadas sedimentares permitem reconstruir etapas da
+              história planetária.
+            </p>
+          </article>
+
+          <article class="number-card">
+            <i class="bi bi-activity"></i>
+            <h3>Grandes transformações</h3>
+            <p>
+              A escala geológica organiza extinções, mudanças climáticas naturais,
+              tectonismo e evolução da vida.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="hierarchy wrapper reveal" aria-labelledby="escala-geologica">
+        <h2 id="escala-geologica">Como funciona a escala de tempo geológico</h2>
+        <p class="section-intro">
+          A cronologia geológica é hierárquica. Cada nível detalha melhor os eventos
+          que moldaram a Terra.
+        </p>
+
+        <div class="hierarchy__flow" role="list" aria-label="Hierarquia geológica">
+          <article class="level-card" role="listitem" tabindex="0">
+            <span class="level-card__tag">Nível 1</span>
+            <h3>Éons</h3>
+            <p>Maiores divisões da história da Terra.</p>
+          </article>
+
+          <div class="level-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
+
+          <article class="level-card" role="listitem" tabindex="0">
+            <span class="level-card__tag">Nível 2</span>
+            <h3>Eras</h3>
+            <p>Subdivisões dos éons com marcos evolutivos amplos.</p>
+          </article>
+
+          <div class="level-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
+
+          <article class="level-card" role="listitem" tabindex="0">
+            <span class="level-card__tag">Nível 3</span>
+            <h3>Períodos</h3>
+            <p>Subdivisões das eras, com eventos ambientais e biológicos.</p>
+          </article>
+
+          <div class="level-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
+
+          <article class="level-card" role="listitem" tabindex="0">
+            <span class="level-card__tag">Nível 4</span>
+            <h3>Épocas</h3>
+            <p>Divisões mais específicas para análises detalhadas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="comparison wrapper reveal" aria-labelledby="comparacao">
+        <h2 id="comparacao">Tempo geológico x Tempo humano</h2>
+        <div class="comparison__grid">
+          <article class="compare-card compare-card--geo">
+            <h3><i class="bi bi-mountain"></i> Tempo geológico</h3>
+            <ul>
+              <li>Dura milhões e bilhões de anos.</li>
+              <li>Inclui tectonismo, formação de continentes e oceanos.</li>
+              <li>Registra fósseis e extinções em massa.</li>
+              <li>Envolve mudanças climáticas naturais de longo prazo.</li>
+              <li>Ritmo geralmente lento em escala humana.</li>
+            </ul>
+          </article>
+
+          <article class="compare-card compare-card--human">
+            <h3><i class="bi bi-people-fill"></i> Tempo humano</h3>
+            <ul>
+              <li>É extremamente recente na história do planeta.</li>
+              <li>Inclui agricultura, cidades, escrita e ciência moderna.</li>
+              <li>Acelera com industrialização e tecnologia.</li>
+              <li>Ocupa fração mínima do “ano da Terra”.</li>
+              <li>Produz impactos globais em poucos séculos.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="timeline wrapper reveal" aria-labelledby="timeline-titulo">
+        <h2 id="timeline-titulo">A história da Terra em 1 ano</h2>
+        <p class="section-intro">
+          Passe o mouse (ou toque, no celular) sobre os marcos para explorar cada
+          evento. A narrativa mostra como a presença humana surge apenas no fim de
+          31 de dezembro.
+        </p>
+
+        <div class="timeline__toolbar" role="group" aria-label="Controles da linha do tempo">
+          <p class="timeline__counter">Marco ativo: <strong id="timelineCounter">1/10</strong></p>
+          <div class="timeline__actions">
+            <button id="timelinePrev" class="timeline__nav" type="button" aria-label="Ir para o marco anterior">
+              <i class="bi bi-arrow-left"></i> Anterior
+            </button>
+            <button id="timelineNext" class="timeline__nav" type="button" aria-label="Ir para o próximo marco">
+              Próximo <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="timeline__scroller" aria-label="Navegação da linha do tempo">
+          <div class="timeline__months" aria-hidden="true">
+            <span>Jan</span><span>Fev</span><span>Mar</span><span>Abr</span><span>Mai</span><span>Jun</span>
+            <span>Jul</span><span>Ago</span><span>Set</span><span>Out</span><span>Nov</span><span>Dez</span>
+          </div>
+
+          <div class="timeline__rail" id="timelineRail" role="list" aria-label="Marcos da história da Terra"></div>
+        </div>
+
+        <article class="timeline__detail" id="timelineDetail" aria-live="polite">
+          <p class="timeline__date">Selecione um marco</p>
+          <h3 class="timeline__event">Explore a linha do tempo</h3>
+          <p class="timeline__desc">
+            Esta visualização condensa 4,54 bilhões de anos em 12 meses para comparar
+            a profundidade do tempo geológico com a brevidade do tempo humano.
+          </p>
+        </article>
+      </section>
+
+      <section class="anthropocene wrapper reveal" aria-labelledby="antropoceno">
+        <h2 id="antropoceno">Antropoceno: quando a humanidade deixa marcas geológicas</h2>
+        <p class="section-intro">
+          O termo Antropoceno propõe que a ação humana já altera o planeta de forma
+          tão intensa que deixa sinais duradouros no registro geológico.
+        </p>
+
+        <div class="impact-grid" role="list" aria-label="Exemplos de marcas do Antropoceno">
+          <article class="impact-card" role="listitem">
+            <i class="bi bi-recycle"></i>
+            <h3>Poluição plástica</h3>
+            <p>Microplásticos já aparecem em sedimentos, oceanos e cadeias alimentares.</p>
+          </article>
+          <article class="impact-card" role="listitem">
+            <i class="bi bi-cloud-haze2"></i>
+            <h3>Emissões de CO₂</h3>
+            <p>Elevação rápida da concentração de gases de efeito estufa na atmosfera.</p>
+          </article>
+          <article class="impact-card" role="listitem">
+            <i class="bi bi-thermometer-sun"></i>
+            <h3>Aquecimento global</h3>
+            <p>Temperatura média em alta, com efeitos climáticos globais mensuráveis.</p>
+          </article>
+          <article class="impact-card" role="listitem">
+            <i class="bi bi-tree"></i>
+            <h3>Desmatamento</h3>
+            <p>Transformação acelerada de paisagens e perda de serviços ecossistêmicos.</p>
+          </article>
+          <article class="impact-card" role="listitem">
+            <i class="bi bi-bug"></i>
+            <h3>Extinção acelerada</h3>
+            <p>Taxas de desaparecimento de espécies muito acima do padrão natural.</p>
+          </article>
+          <article class="impact-card" role="listitem">
+            <i class="bi bi-radioactive"></i>
+            <h3>Resíduos e radioisótopos</h3>
+            <p>Materiais industriais e sinais nucleares atuam como marcadores estratigráficos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reflection wrapper reveal" aria-labelledby="reflexao">
+        <h2 id="reflexao">Por que isso importa hoje?</h2>
+        <ul>
+          <li>A humanidade é muito recente em relação ao tempo geológico.</li>
+          <li>Mesmo recente, já altera o planeta em escala global.</li>
+          <li>Entender essa escala amplia a noção de responsabilidade ambiental.</li>
+          <li>
+            O tema se conecta diretamente a mudanças climáticas, uso de recursos,
+            biodiversidade e futuro das próximas gerações.
+          </li>
+        </ul>
+        <blockquote>
+          A humanidade acabou de chegar à história da Terra, mas já transformou
+          profundamente o planeta.
+        </blockquote>
+      </section>
+    </main>
+
+    <footer class="footer wrapper">
+      <p>
+        Infográfico acadêmico desenvolvido para apresentação escolar: conteúdo
+        científico, síntese visual e análise crítica.
+      </p>
+      <a href="#topo" class="back-top">Voltar ao topo <i class="bi bi-arrow-up"></i></a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
